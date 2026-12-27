@@ -1,0 +1,8 @@
+[
+  {"repo":"future-agi/agent-learning-kit","metric":"license","claimed":"Apache-2.0"},
+  {"repo":"future-agi/agent-learning-kit","metric":"archived","claimed":true},
+  {"repo":"future-agi/agent-learning-kit","metric":"default branch","claimed":"main"},
+  {"repo":"future-agi/agent-learning-kit","metric":"revenue","claimed":1000000},
+  {"repo":"future-agi/traceAI","metric":"default branch","claimed":"main"},
+  {"repo":"future-agi/traceAI","metric":"license","claimed":"MIT"}
+]

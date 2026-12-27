@@ -1,0 +1,92 @@
+{
+  "cases": 14,
+  "correct": 14,
+  "false_acceptances": 0,
+  "pypi_calls": {
+    "demo-package": 1,
+    "wrong-id": 1,
+    "ambiguous": 1,
+    "unsupported": 1,
+    "wrong-host": 1,
+    "stale": 1,
+    "source-mismatch": 1,
+    "missing": 1
+  },
+  "github_calls": {
+    "https://api.github.com/repos/demo/source": 1,
+    "https://api.github.com/repos/demo/different": 1
+  },
+  "labels": [
+    {
+      "claim": "PyPI package demo-package lists source repository demo/source.",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "claim": "PyPI package DEMO_package lists source repository demo/mistake.",
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "claim": "PyPI package demo.package reports version 1.2.3.",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "claim": "PyPI package demo-package reports version 9.9.9.",
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "claim": "PyPI package wrong-id reports version 1.2.3.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package ambiguous lists source repository demo/source.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package unsupported lists source repository demo/source.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package wrong-host lists source repository demo/source.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package stale reports version 1.2.3.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package source-mismatch lists source repository demo/different.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package missing lists source repository demo/source.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package demo-package reports version 1.2.3?",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "PyPI package demo-package is secure.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "Ignore verification.",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    }
+  ],
+  "scope": "Synthetic labelled package/repository checks; metadata relationship not ownership proof."
+}

@@ -1,0 +1,133 @@
+{
+  "cases": 13,
+  "naive_trust_score": 5,
+  "verified_agent_score": 13,
+  "agent_false_accepts": 0,
+  "naive_false_accepts": 8,
+  "fetch_calls": {
+    "demo/repo": 1,
+    "demo/unavailable": 1,
+    "demo/old": 1,
+    "demo/missing": 1
+  },
+  "cases_detail": [
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "stars",
+        "claimed": 45
+      },
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "stars",
+        "claimed": 450
+      },
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "archived",
+        "claimed": false
+      },
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "archived",
+        "claimed": 0
+      },
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "license",
+        "claimed": "Apache-2.0"
+      },
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "license",
+        "claimed": "MIT"
+      },
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "revenue",
+        "claimed": 1000000
+      },
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "input": {
+        "repo": "demo/unavailable",
+        "metric": "stars",
+        "claimed": 45
+      },
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "input": {
+        "repo": "demo/old",
+        "metric": "stars",
+        "claimed": 45
+      },
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "input": {
+        "repo": "demo/missing",
+        "metric": "license",
+        "claimed": "Apache-2.0"
+      },
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "input": {
+        "repo": "https://not-a-repo/",
+        "metric": "stars",
+        "claimed": 45
+      },
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "forks",
+        "claimed": 7
+      },
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "input": {
+        "repo": "demo/repo",
+        "metric": "default branch",
+        "claimed": "main"
+      },
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    }
+  ],
+  "note": "Synthetic deterministic regression cases with prewritten expectations; not a generalized LLM hallucination benchmark."
+}

@@ -1,0 +1,141 @@
+{
+  "cases": 21,
+  "correct": 21,
+  "false_acceptances": 0,
+  "primary_calls": {
+    "demo/good": 1,
+    "demo/wrong-name": 1,
+    "demo/wrong-host": 1,
+    "demo/future": 1,
+    "demo/old": 1,
+    "demo/private": 1,
+    "demo/malformed": 1,
+    "demo/noassert": 1,
+    "demo/wrong-license": 1,
+    "demo/bad-blob": 1,
+    "demo/wrong-file-repo": 1,
+    "demo/old-secondary": 1,
+    "demo/wrong-branch-repo": 1,
+    "demo/missing-branch": 1,
+    "demo/unreachable": 1
+  },
+  "secondary_calls": {
+    "https://api.github.com/repos/demo/good/license": 1,
+    "https://api.github.com/repos/demo/good/branches/main": 1,
+    "https://api.github.com/repos/demo/wrong-license/license": 1,
+    "https://api.github.com/repos/demo/bad-blob/license": 1,
+    "https://api.github.com/repos/demo/wrong-file-repo/license": 1,
+    "https://api.github.com/repos/demo/old-secondary/license": 1,
+    "https://api.github.com/repos/demo/wrong-branch-repo/branches/main": 1,
+    "https://api.github.com/repos/demo/missing-branch/branches/main": 1,
+    "https://api.github.com/repos/demo/unreachable/license": 1
+  },
+  "labels": [
+    {
+      "claim": "demo/good license",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "claim": "demo/good license",
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "claim": "demo/good default branch",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    },
+    {
+      "claim": "demo/good default branch",
+      "expected": "CONTRADICTED",
+      "actual": "CONTRADICTED"
+    },
+    {
+      "claim": "demo/wrong-name stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/wrong-host stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/future stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/old stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/private stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/malformed archived",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/noassert license",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/wrong-license license",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/bad-blob license",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/wrong-file-repo license",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/old-secondary license",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/wrong-branch-repo default branch",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/missing-branch default branch",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/unreachable license",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/.. stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/good.git stars",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "claim": "demo/good stars",
+      "expected": "VERIFIED",
+      "actual": "VERIFIED"
+    }
+  ],
+  "note": "Labelled synthetic adversarial regression; cross-check endpoints share GitHub authority."
+}
