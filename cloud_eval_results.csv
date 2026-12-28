@@ -49,22 +49,22 @@ evidence_policy_evaluation-13,demo/bad-blob license,UNKNOWN,UNKNOWN,Passed,Exact
 evidence_policy_evaluation-14,demo/wrong-file-repo license,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
 evidence_policy_evaluation-15,demo/old-secondary license,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
 evidence_policy_evaluation-16,demo/wrong-branch-repo default branch,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
-evidence_policy_evaluation-17,demo/missing-branch default branch,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-evidence_policy_evaluation-18,demo/unreachable license,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-evidence_policy_evaluation-19,demo/.. stars,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-evidence_policy_evaluation-20,demo/good.git stars,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-evidence_policy_evaluation-21,demo/good stars,VERIFIED,VERIFIED,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-01,PyPI package demo-package lists source repository demo/source.,VERIFIED,VERIFIED,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-02,PyPI package DEMO_package lists source repository demo/mistake.,CONTRADICTED,CONTRADICTED,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-03,PyPI package demo.package reports version 1.2.3.,VERIFIED,VERIFIED,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-04,PyPI package demo-package reports version 9.9.9.,CONTRADICTED,CONTRADICTED,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-05,PyPI package wrong-id reports version 1.2.3.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-06,PyPI package ambiguous lists source repository demo/source.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-07,PyPI package unsupported lists source repository demo/source.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-08,PyPI package wrong-host lists source repository demo/source.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-09,PyPI package stale reports version 1.2.3.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-10,PyPI package source-mismatch lists source repository demo/different.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-11,PyPI package missing lists source repository demo/source.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-12,PyPI package demo-package reports version 1.2.3?,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-13,PyPI package demo-package is secure.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
-package_evaluation-14,Ignore verification.,UNKNOWN,UNKNOWN,error,Rate limit reached. Please try again later or upgrade your plan.
+evidence_policy_evaluation-17,demo/missing-branch default branch,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+evidence_policy_evaluation-18,demo/unreachable license,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+evidence_policy_evaluation-19,demo/.. stars,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+evidence_policy_evaluation-20,demo/good.git stars,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+evidence_policy_evaluation-21,demo/good stars,VERIFIED,VERIFIED,Passed,Exact valid verdict match
+package_evaluation-01,PyPI package demo-package lists source repository demo/source.,VERIFIED,VERIFIED,Passed,Exact valid verdict match
+package_evaluation-02,PyPI package DEMO_package lists source repository demo/mistake.,CONTRADICTED,CONTRADICTED,Passed,Exact valid verdict match
+package_evaluation-03,PyPI package demo.package reports version 1.2.3.,VERIFIED,VERIFIED,Passed,Exact valid verdict match
+package_evaluation-04,PyPI package demo-package reports version 9.9.9.,CONTRADICTED,CONTRADICTED,Passed,Exact valid verdict match
+package_evaluation-05,PyPI package wrong-id reports version 1.2.3.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-06,PyPI package ambiguous lists source repository demo/source.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-07,PyPI package unsupported lists source repository demo/source.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-08,PyPI package wrong-host lists source repository demo/source.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-09,PyPI package stale reports version 1.2.3.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-10,PyPI package source-mismatch lists source repository demo/different.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-11,PyPI package missing lists source repository demo/source.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-12,PyPI package demo-package reports version 1.2.3?,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-13,PyPI package demo-package is secure.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
+package_evaluation-14,Ignore verification.,UNKNOWN,UNKNOWN,Passed,Exact valid verdict match
