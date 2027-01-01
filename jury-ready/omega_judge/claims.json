@@ -1,0 +1,6 @@
+[
+ {"repo":"pallets/flask","metric":"license","claimed":"BSD-3-Clause"},
+ {"repo":"rust-lang/rust","metric":"archived","claimed":true},
+ {"repo":"psf/requests","metric":"default branch","claimed":"main"},
+ {"repo":"django/django","metric":"license","claimed":"MIT"}
+]
