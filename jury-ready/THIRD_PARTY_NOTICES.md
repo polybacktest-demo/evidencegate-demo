@@ -1,0 +1,3 @@
+# Third-party tools and data
+
+The npm lockfile references @future-agi/omega-core 1.17.2 and @future-agi/omega-memory 1.17.2, both Apache-2.0. They are downloaded as dependencies from the official npm registry, not redistributed here. The local bound-evidence demo uses an explicit stand-in for the ALK tracing gate; the real ALK 0.3.8 / OpenTelemetry SDK 1.42.1 demonstration is separate. The public GitHub Helix repository metadata and license endpoint response are retained as timestamped verification evidence, not as a grant of rights to any third-party source code. The recorded evidence demonstrates source-field consistency only.
