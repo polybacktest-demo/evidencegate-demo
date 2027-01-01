@@ -1,0 +1,1 @@
+pallets/werkzeug is licensed under MIT. pallets/werkzeug's default branch is main.

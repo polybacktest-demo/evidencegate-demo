@@ -1,0 +1,1 @@
+The GitHub repository pydantic/pydantic uses the MIT license. The default branch of pallets/werkzeug is main.
