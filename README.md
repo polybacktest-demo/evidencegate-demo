@@ -56,3 +56,7 @@ See `proof/sdk_20261228/`: independent fresh input, original network-failure res
 ## Scope and privacy
 
 This is a bounded research verifier, not a universal fact checker or proof of software safety. It can abstain on unsupported wording and insufficient evidence. The recorded trace has infrastructure metadata removed; span hierarchy, evidence attributes and timing are retained. No private project history, credentials, private repositories or model weights are distributed. This standalone contest demo contains no main-project source and has no public code license selected. The full production projects are not included.
+
+## Judge-ready Omega continuation demo (Jan 1)
+
+[Open the isolated judge package and instructions](jury-ready/README.md). Supply 2–12 structured claims about public GitHub repositories, capture evidence, and reproduce an uninterrupted run and a scheduled pause/resume comparison. The separate manual pause instructions support a judge-initiated pause. The original demo and evaluation evidence above remain unchanged. The added package is bounded to public-repository fields, and no main-project source or credentials are included.
