@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+omega_judge/fresh-check/
+omega_judge/judge-job/
+omega_judge/scheduled-job/
+
+omega_judge/judge_runs/
