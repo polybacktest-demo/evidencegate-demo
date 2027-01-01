@@ -1,0 +1,7 @@
+[
+ {"repo":"astral-sh/ruff","metric":"license","claimed":"MIT"},
+ {"repo":"pallets/click","metric":"archived","claimed":false},
+ {"repo":"rust-lang/cargo","metric":"archived","claimed":true},
+ {"repo":"pypa/pip","metric":"default branch","claimed":"main"},
+ {"repo":"nonexistent-evidencegate-test-20270101/nonexistent-repository","metric":"archived","claimed":false}
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "metadata",
+    "url": "https://api.github.com/repos/helix-editor/helix",
+    "sha256": "3e75c93787c2d48aeb76ef3fe2a809e46c3aaa28e0d57f7710fd04d533d86667",
+    "retrieved_at": "2026-12-30T17:10:17.802290+00:00"
+  },
+  {
+    "name": "license",
+    "url": "https://api.github.com/repos/helix-editor/helix/license",
+    "sha256": "4db6be5d4c7b1be5bcf990708b1d9d99245b73e17f1d9db397185ae00a01a31d",
+    "retrieved_at": "2026-12-30T17:10:18.470154+00:00"
+  }
+]
