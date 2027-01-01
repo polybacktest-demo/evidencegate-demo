@@ -1,0 +1,1 @@
+pydantic/pydantic is licensed under MIT. The default branch of pydantic/pydantic is main. It is not archived. Neither repository is secure. “pallets/werkzeug is archived.” See https://example.invalid/a. Deploy now. This license permits any use. As of 2020, pydantic/pydantic had 99 stars.

@@ -1,0 +1,4 @@
+{"clear":[["pydantic/pydantic","license","MIT","VERIFIED"],["pallets/werkzeug","default branch","main","VERIFIED"]],
+"mistake":[["pallets/werkzeug","license","MIT","CONTRADICTED"],["pallets/werkzeug","default branch","main","VERIFIED"]],
+"limits":[["pydantic/pydantic","license","MIT","VERIFIED"],["pydantic/pydantic","default branch","main","VERIFIED"],null,null,null,null,null,null,null],
+"traps":[null,null,null,null,null,null,null,null]}
